@@ -15,4 +15,9 @@ This would give us two tags, home and storeOwner. home would be connected to a r
 
 This would define two tags: storeOwner and item. item would be a randomly selected object from the inventory array of the store property of the storeOwner that was randomly selected from the storeOwners array.
 
-What this system allows us to do is easily define actions for this strategy, using the tags we just defined:
+What this system allows us to do is easily define actions for this strategy, using the tags we just defined. Here is a full example of a killEnemy strategy using the defined enemy tag:
+
+    questGen.strategies.killEnemy = QUESTIFY.createStrategy(["[ENEMY]:'enemy'"], 
+        [{action: 'goto', actionArgs = [['pc', 'enemy:location']]},
+         {action: 'kill', actionArgs = [['pc', 'enemy:location'], ['enemy']]},
+         {action: 'report', actionArgs = [['pc', 'giver:location'], ['giver', 'enemy']]}]);
