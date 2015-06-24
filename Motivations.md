@@ -1,5 +1,5 @@
 # Motivations
-Motivations are assigned to a quest giving entity to represent types of quests that the entity could give. For example, a priest would probably give out quests based on his "religious" or "knowledge" motivations. That priest should probably not have a "destruction" motivation. Motivations essentially work as an array of strategies that are randomly selected from to build a quest. You can define a motivation as follows:
+Motivations are assigned to a quest giving entity to represent types of quests that the entity could give. For example, a priest would probably give out quests based on his "religion" or "knowledge" motivations. That priest should probably not have a "destruction" motivation. Motivations essentially work as an array of strategies that are randomly selected from to build a quest. You can define a motivation as follows:
 
     questGen.motivations.knowledge = QUESTIFY.createMotivation([questGen.strategies.explore, questGen.strategies.goAndLearn]);
 
