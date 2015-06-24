@@ -1,7 +1,7 @@
 # Actions
 Actions represent a single task that a player must complete in a quest. such as _goto_ a location, _kill_ an enemy, or _report_ to the quest giver. Actions are generic and do not require you to know which location/enemy/person/object/etc. the action is actually being performed on (That is defined during strategy creation, see the "strategies" page). An action is created with an array of condition functions to check to determine if the action is complete. For example, we could define a "kill" action as follows:
 
-    questGen.atomicActions.kill = QUESTIFY.createAtomicAction(...);
+    questGen.atomicActions.kill = QUESTIFY.createAtomicAction([...]);
 
 The use of the word "atomicAction" is there to differentiate between a feature that is planned for the future.
 
