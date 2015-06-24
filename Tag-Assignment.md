@@ -14,3 +14,5 @@ This would give us two tags, home and storeOwner. home would be connected to a r
     QUESTIFY.createStrategy(["[storeOwners]:'storeOwner':store:[inventory]:'item'"], {});
 
 This would define two tags: storeOwner and item. item would be a randomly selected object from the inventory array of the store property of the storeOwner that was randomly selected from the storeOwners array.
+
+What this system allows us to do is easily define actions for this strategy, using the tags we just defined:
